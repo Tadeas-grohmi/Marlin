@@ -103,3 +103,10 @@
 #ifndef BEEPER_PIN
   #define BEEPER_PIN                          37  // Always define beeper pin so Play Tone works with ExtUI
 #endif
+
+#if ENABLED(DWIN_CREALITY_LCD)
+  #define BTN_EN1                              31
+  #define BTN_EN2                              33
+  #define BTN_ENC                              35
+#endif
+
